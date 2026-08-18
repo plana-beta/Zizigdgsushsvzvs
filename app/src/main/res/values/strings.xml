@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Plan A</string>
+    <string name="nav_today">Aujourd\'hui</string>
+    <string name="nav_activities">Activités</string>
+    <string name="nav_load">Charge &amp; Forme</string>
+    <string name="nav_health">Santé</string>
+    <string name="nav_garage">Garage</string>
+    <string name="nav_wrapped">Saison</string>
+</resources>

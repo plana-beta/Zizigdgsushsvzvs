@@ -1,0 +1,6 @@
+{
+  "name": "Plan A",
+  "description": "Advanced endurance cycling & athletic coach with adaptive load modeling (CTL/ATL/TSB), Health Connect biometric sync, power zones, and gear maintenance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
